@@ -1,0 +1,12 @@
+{
+  "connection_budget": 18,
+  "stream_cap": 12,
+  "backends": {
+    "main": {
+      "generation": 2
+    },
+    "backup": {
+      "generation": 3
+    }
+  }
+}

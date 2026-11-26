@@ -1,0 +1,5 @@
+{"at": 1, "kind": "open", "stream": "r", "backend": "main", "mode": "read", "id": "k1"}
+{"at": 2, "kind": "disconnect", "stream": "r", "session": "old"}
+{"at": 3, "kind": "switch", "stream": "r", "backend": "backup"}
+{"at": 4, "kind": "grant", "stream": "r", "credit": 6}
+{"at": 5, "kind": "data", "stream": "r", "offset": 0, "body": "result", "generation": 3}

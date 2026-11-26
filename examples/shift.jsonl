@@ -1,0 +1,13 @@
+{"at": 1, "kind": "open", "stream": "big", "backend": "main", "mode": "write", "id": "k7"}
+{"at": 2, "kind": "grant", "stream": "big", "credit": 12}
+{"at": 3, "kind": "open", "stream": "small", "backend": "main", "mode": "read", "id": "k9"}
+{"at": 4, "kind": "data", "stream": "big", "offset": 0, "body": "aabbcc", "generation": 2}
+{"at": 5, "kind": "grant", "stream": "small", "credit": 6}
+{"at": 6, "kind": "data", "stream": "small", "offset": 0, "body": "OK", "generation": 2}
+{"at": 7, "kind": "client_ack", "stream": "big", "through": 2}
+{"at": 8, "kind": "disconnect", "stream": "big", "session": "first"}
+{"at": 9, "kind": "cancel", "stream": "big", "session": "first"}
+{"at": 10, "kind": "resume", "stream": "big", "prior": "first", "offset": 2, "session": "second"}
+{"at": 11, "kind": "data", "stream": "big", "offset": 6, "body": "7788", "generation": 2}
+{"at": 12, "kind": "backend_effect", "stream": "big", "id": "k7", "released": 2, "state": "write_applied"}
+{"at": 13, "kind": "data", "stream": "big", "offset": 6, "body": "ZZZZ", "generation": 3}
